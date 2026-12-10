@@ -1,6 +1,6 @@
 #!/bin/bash
 # Pull the latest T3 Code into Dalton's fork, keeping his changes.
-export PATH="$HOME/.vite-plus/bin:$PATH"
+export PATH="$HOME/.local/share/vite-plus/bin:$HOME/.vite-plus/bin:$PATH"
 cd "$(dirname "$0")" || exit 1
 git add -A && git commit -qm "my changes (saved before update)" 2>/dev/null
 git fetch -q upstream main || { echo "Couldn't reach GitHub."; read -r; exit 1; }
